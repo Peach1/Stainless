@@ -42,6 +42,15 @@ Memory Safety inference is on by default in Stainless when compiling  `.cpp` fil
 
 NOTE: If you want to use Memory Safety inference with plain C code, use `-std=stlc`to switch the C language dialect to Stainless C.
 
+# Stainless Memsafe Attributes
+
+`[[memfree]]`
+`[[memignore]]` - Disable memsafety check on a function. 
+``[[memopt]]`` - force branching on optionals
+`[[memstatic]]` - annotation for static memory
+`[[memkeep]]`
+`[[memdisown]]`
+
 ## Examples
 
 Examples of code that Stainless rejects by default.
@@ -118,6 +127,8 @@ int main()
 
 ![Simpler and Easier.png](memsafepics/Simpler%20and%20Easier.png)
 
+# 
+
 ## Stainless Memory Safety Inference
 
 - **Designed for experts and beginners** - We wanted a systems language with an easy learning curve - for the beginner, intermediate, expert, & master level. Become a programming master quickly - in a language built by game developers with a speedrunner mindset.
@@ -187,7 +198,7 @@ https://aras-p.info/blog/2018/12/28/Modern-C-Lamentations/
 
 Stainless takes a radical view that the implementors need to be the ones making the future standard, because implementors ask deeper questions about performance and usability.
 
-Stainless is based on C++14, with support for C++17, but we deprecate C++20,23,26, & 29, replacing it with a simpler language that is more compatible with the baremetal-style game developers & engine architects prefer.
+Stainless is based on C++14, with support for C++17, but we deprecate C++20,23 and completely removed C++26, replacing it with a simpler language that is more compatible with the baremetal-style game developers & engine architects prefer.
 
 ---
 
@@ -201,7 +212,7 @@ When do we start focusing on kids, and encouraging the youth to become smarter t
 
 On a technical level, Stainless gives users Memory Safety Inference, Reflection, and a new human-centric vision for technology that is created & programmed by the masses.
 
-On a philosophical level, Stainless is not afraid to ask the crazy questions about life, joy, and returning to the original love for humanity.
+On a philosophical level, Stainless is not afraid to have nuanced thinking about life, joy, and returning to the original love for humanity.
 
 As we end the first quarter of the 21st century, Generation Z (that's me!) is starting to ask deeper philosophical questions of what is truly best for humanity.
 
@@ -211,6 +222,6 @@ We don't need a new iPhone every year,
 
 and we don't need a new C++ every 3 years.
 
-## I would rather have a perfect finale to C++14 than an unfinished implementation of C++26.
+## I would rather have a perfect finale to C++14 than an unfinished draft of C++26.
 
    — Peach1; Some crazy college kid.

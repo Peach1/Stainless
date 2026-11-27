@@ -1,4 +1,4 @@
-# Stainless Steel - The most insane Systems language
+# Stainless Steel - The most INSANE Systems language
 
 **Moving to codeberg.org** - https://codeberg.org/Peach1/Stainless
 
@@ -43,17 +43,25 @@ The Stainless Steel programming language is based on
 
 ## Download Preview
 
-- [Mac - supports every Mac since Snow Leopard (2010 to 2025)](https://github.com/Peach1/Stainless/releases/tag/mac-preview-dec-22-2025)
+- [Mac - supports every Mac since Snow Leopard (2007 to 2027)](https://github.com/Peach1/Stainless/releases/tag/mac-preview-dec-22-2025)
 
-- Windows - coming soon. (Windows XP to Windows 10 or later)
+- Windows - coming soon. (Windows XP, Windows 7 to 11)
 
 - Linux - coming soon
 
 - **Archive.org** mirror - https://web.archive.org/web/20251223003727/https://github.com/Peach1/Stainless
 
-The preview includes the Stainless-clang compiler; Designed to be a drop-in replacement for clang and gcc. Major features include memory safety inference, reflection with sane syntax, and compile-time static_print. It's yours to use forever.
+The preview includes the Stainless-clang compiler; Designed to be a drop-in replacement for clang and gcc. Major features include:
 
-The **Mac** version is an important proof of concept - The same binary works on all Macs released the **past 15 years** - 2010 to 2025. **goodbye Planned Obsolescence**
+- memory safety inference
+
+- reflection with sane syntax,
+
+- and compile-time static_print.
+
+It's yours to use forever.
+
+The **Mac** version is an important proof of concept - The same binary works on all Macs released the **past 20 years** - 2007 to 2027. **goodbye Planned Obsolescence**
 
 Chatrooms:
 
@@ -62,7 +70,7 @@ Chatrooms:
 (We plan to make our own self-hosted Discord alternative eventually)
 ---
 
-The Stainless 3D graphics and video game toolkit is coming soon.
+- The Stainless 3D graphics and video game toolkit is coming soon.
 
 The full release of Stainless will include `snowbuild` and `snowman` our build system & package manager for Stainless and C++.
 
@@ -70,7 +78,9 @@ We are also preparing to launch a first-class IDE with documentation that hyperl
 
 ## Stainless is Humanity-First
 
-Stainless is a **humanity-first**, <u>family-owned</u> technology toolchain that lets you own everything. It's a systems language that lets experts and kids be brilliant naturally. Understand how everything works, explore the depths of computer hardware & software - from the low-level to the highest level. Stainless preserves the historical record of computer science and gives everyone access to authentic buildable source code for games, scientific experiments, and culturally significant software written from the 1990s to 2025 and beyond.
+Stainless is a **humanity-first**, <u>family-owned</u> technology toolchain that lets you own everything. It's a systems language that lets experts and kids be brilliant naturally. Understand how everything works, explore the depths of computer hardware & software - from the low-level to the highest level. Stainless preserves the historical record of computer science and gives everyone access to authentic buildable source code for **video games**, **scientific experiments**, and **culturally significant software** written from the 1990s to 2027 and beyond.
+
+![Human Made.png](Stainless/Human_Made.png)
 
 Stainless is made for beginners, enthusiasts, and industry experts to master art, science, & technology, and to rekindle our original love for humanity & creativity.
 
@@ -80,7 +90,7 @@ Stainless is made for beginners, enthusiasts, and industry experts to master art
 
 - **Low-friction** - Stainless is source-compatible with C, C++, and Objective C.
 
-- **Memory-safety inference** - Detect errors at compile time, so you can have more fun time. No annotation required. (`-Werror=memsafe` on by default)
+- **Memory-safety inference** - Detect errors at compile time, so you can have more fun time. No annotation required. (`-Werror=memsafe` )
 
 - **Cross-platform & easy to build** - The compiler, libraries, and headers exist in one folder - `snow`, so you can put it on a USB stick. No globals, no environment variables, no configuration. We studied how to make 1 portable compiler that builds for all the known computer systems on the planet.
 
@@ -112,15 +122,13 @@ Stainless is made for beginners, enthusiasts, and industry experts to master art
 
 - **Easy archiving** - Stainless can be downloaded once and used offline forever (easy archiving)
 
-- **Multi-lingual Systems literacy** - Stainless lets you access the native system's language by default, we're basically C & C++ in 1 language, but fancier.
+- **Native Systems literacy** - Stainless lets you access the native system's language by default, we're basically C & C++ in 1 language, but fancier.
 
 - **C++14 4ever** - We made a simpler, more cross-platform, faster-to-compile, Long Term Support version of C++ that keeps the language stable, and realistic for an individual to master. We believe baremetal C++14 will remain the most widely used version of C++ in the future; and the C++20 to 29 series will fall out of use due to its slow compile times and difficult syntax compared to C++14. Stainless provides a reflection syntax usable in C++14 or later, and 3x faster compile times compared to C++26. 
 
 - Designed with a **less is more** philosophy
 
 ## Examples
-
-For more advanced examples, see: Peach1/examples
 
 ### Memory Safety Inference
 
@@ -130,9 +138,9 @@ For more advanced examples, see: Peach1/examples
 
 Works with the original C and C++ code without having to rewrite everything.
 
-Stainless **memsafe** (which is an error by default)
+Stainless **memsafe** works on Objective C & C++ too, useful for Apple developers.
 
-(use `-Wmemsafe` to turn into a warning)
+(use `-Wmemsafe` to turn on, and `-Wmemsafe-off` to turn off)
 
 The following is caught at compile-time:
 
@@ -143,6 +151,8 @@ The following is caught at compile-time:
 - Modifying a container while looping over it
 
 - Returning data of destroyed container .c_str() or .data()
+
+- More to come
 
 More safety inference is on the roadmap:
 
@@ -181,7 +191,7 @@ I started Stainless in the early 2000s when I was 10. I grew up with the tech in
 
 [Learned Helplessness - YouTube](https://www.youtube.com/watch?v=gFmFOmprTt0)
 
-I treat C and C++ as more than just tools, they are real immersive languages with stories and sagas. There is a real language acquisition aspect to the culture of C & C++ - they are truly lived-in languages, with many people from diverse times and backgrounds. It's more than just business, there's love.
+I treat C and C++ as more than just tools, they are real immersive languages with stories and sagas. There is a real language-acquisition aspect to the culture of C & C++ - they are truly lived-in languages, with many people from diverse times and backgrounds. It's more than just business, there's love.
 
 ## C & C++ are here to stay, and we're Upgrading them.
 
@@ -193,9 +203,9 @@ Kids have the power to change the world, and we need to invest in humanity more.
 
 ![PS5.png](Stainless/PS5.png)
 
-C and C++ are the only language where you can see the journey of a **rocket science game developer** (John Carmack) make *multiple* **commercially successful game engines** *and* open source them. With C & C++ you see a programming language that kickstarted the video games industry at the turn of the century.
+C and C++ are the only language where you can see the journey of a **rocket scientist game developer** (John Carmack) make *multiple* **commercially successful game engines** *and* open source them. With C & C++ you see a programming language that kickstarted the video games industry at the turn of the century.
 
-You can't get cooler than that, so Stainless promotes literacy & source-compatibility with systems and game engines from the 1990s, early 2000s, to 2025.
+You can't get cooler than that, so Stainless promotes literacy & source-compatibility with systems and game engines from the 1990s, early 2000s, to 2027 and beyond.
 
 ## Systems Requirements that are Unchanging
 
@@ -203,13 +213,13 @@ You can't get cooler than that, so Stainless promotes literacy & source-compatib
 
 - We made 1 language and runtime that is automatically compatible with all computers, to the fullest extent. Cross-compiles by default.
 
-- We support Windows XP to Windows 10.
+- We support Windows XP and Windows 7 to 11.
 
-- We support every Intel Mac since Mac OS X Snow Leopard (2010) and every M series Mac (2020 and later)
+- We support every Intel Mac since Mac OS X Leopard (2007) and every M series Mac (2020 and later). That's **20** years of memorized Macs, 2007 to 2027 and beyond!
 
-- We support more than 10 years of vintage hardware, and will continue to do so
+- We support more than 20 years of hardware, and will continue to expand support for past and future systems.
 
-- We designed Stainless to work on today's hardware for the next 15 years.
+- We designed Stainless to work on today's hardware for the next 20 years.
 
 - Take a guess which language is permanently removed from the toolchain.
 
@@ -219,7 +229,7 @@ You can't get cooler than that, so Stainless promotes literacy & source-compatib
 
 We host our own git implementation, we built our own command line tools, we own the compiler, the Stainless language, and asm code generator `Voltro` - specifically so modern and vintage tech never goes out of style.
 
-Self-hosting is what allows Stainless to run on 15 years of hardware and software.
+Self-hosting is what allows Stainless to run on 20 years of hardware and software.
 
 We plan to make the language work on even more vintage hardware, we've gotten requests to add support for the Gameboy and PowerPC, and we're working on it.
 
@@ -233,7 +243,7 @@ Stainless is built on Ohana.
 
 ![ohana-means-family Lilo and Stitch.jpg](Stainless/ohana-means-family%20Lilo%20and%20Stitch.jpg)
 
-Our hardware and software is here to stay.
+**Stainless software** means 20 years of long term support, so nobody gets left behind or forgotten.
 
 ## Stainless and The Hawaiian Language
 
@@ -243,7 +253,7 @@ https://www.hawaiianflair.com/blogs/news/the-history-of-hawaiian-language-suppre
 
 In 1893, the American **Committee of Safety** led an <u>illegal overthrow</u> of the Hawaiian kingdom and whipped the native Hawaiians, to prevent them from speaking their native Hawaiian language - not because of "safety", but because the ruling class wanted control.
 
-The American government wants to kill the C programming language for the same reasons the feds tried to kill the Hawaiian language - The ruling class did not want the native islanders to organize a rebellion against the self-appointed American rulers.
+The **American government wants to kill the C programming language** for the same reasons the feds tried to kill the Hawaiian language - The ruling class did not want the native islanders to organize a rebellion against the self-appointed American rulers.
 
 Big tech does not want the public to know that within every computer is the ability to make a **Universal Systems Language** that works on every hardware and operating system on the planet - a systems language truly owned by the people. 
 
@@ -253,7 +263,7 @@ but we can absolutely learn from Hawaiian, and protect languages of the future.
 
 ## Family-owned language
 
-We want technology family-owned, independently-controlled, and offline-centric.
+We want family-owned, independently-controlled, and offline-centric technology.
 
 We want technology easy to repair, easy to reprogram, without needing approval from the manufacturer.
 
@@ -273,7 +283,19 @@ Stainless Steel: The most insane systems language.
 
 ## Timeless Technology
 
-We took time-tested standards, C99, C++14, OpenGL ES 3.0, POSIX, HTML/CSS and turned it into 1 fluent, fully-native technology that compiles to native code for all major systems from the past 20 years.
+We took time-tested standards,
+
+- C99
+
+- C++14
+
+- OpenGL ES 3.0
+
+- POSIX,
+
+- HTML/CSS
+
+- and turned it into 1 fluent, fully-native technology that compiles to native code for all major systems from the past 20 years.
 
 Stainless removes all the unnecessary layers and makes 1 user-friendly language to control your device. No need for bindings, Stainless developers have direct access to the system.
 
@@ -281,7 +303,7 @@ We are source-compatible with 3 existing systems languages. We live alongside 30
 
 Stainless is a concise summary of the best parts of the first 25 years of the millennium.
 
-We already support hardware and operating systems from the past 15 years, and plan to extend support forwards and backwards as the Stainless language reaches mass-adoption.
+We already support hardware and operating systems from the past **20 years**, and plan to extend support forwards and backwards as the Stainless language reaches mass-adoption.
 
 Other languages don't go out of their way to declare specific hardware and operating systems as Supported Forever.
 
@@ -289,7 +311,7 @@ We're crazy enough to declare **Mac OS X Snow Leopard** as a historical treasure
 
 ## Why C++14 4ever?
 
-There hasn't been a chance to truly **refine** technology in over a decade. We think it's time to create an easy-to-master C++ that *STAYS* simple, so the majority of the population understands how to create their own technology. The C++ standards committee would never approve of a "C++ final", so we built Stainless Steel. It's an unchanging constant for experts to teach the next generation - It's better for humanity to have one long-term language that works well, changes slowly, and keeps prior expertise relevant for a long time, this is a key feature of natural languages!.
+There hasn't been a chance to truly **refine** technology in over a decade. We think it's time to create an easy-to-master C++ that *STAYS* simple, so the majority of the population understands how to create their own technology. The **C++ standards committee would never approve of a "C++ final"**, so we built **Stainless Steel**. It's an unchanging constant for experts to teach the next generation - It's better for humanity to have one long-term language that works well, changes slowly, and keeps prior expertise relevant for a long time, this is a key feature of natural languages!.
 
  Systems programming knowledge doesn't have to be restricted to the elite big tech experts anymore. Stainless is built on the most widely understood versions of C and modern C++ that every systems expert on the planet knows. We need 1 systems language where the technology expertise is easily transferred between generations, so we can understand the past - and create an insanely great future.
 
@@ -321,7 +343,7 @@ This will be a disaster, please consider not making rust mandatory.
 
 ---
 
-The Rust mandate is a government-endorsed supply chain attack.
+The Rust mandate is a **government-endorsed supply chain attack.**
 
 It is in the shareholders interest to artificially devalue working technology so the public is forced into perpetual debt to large businesses. Rust we see you - and we're breaking up with you.
 
@@ -356,7 +378,8 @@ We made Stainless technology to make humanity smarter, so you can live life outs
 - Stanley Meyer
 - Brandy Vaughan
 - Alan Turing
-- Edward Snowden
+- Leo Tolstoy
+- Mac OS X Snow Leopard
 - Steve Jobs
 - Revelation 22
 - And viewers like you.
@@ -369,7 +392,9 @@ We made Stainless technology to make humanity smarter, so you can live life outs
 
 We dedicate this language to:
 
-**Stanley Meyer** - Thermonuclear physicist & Inventor of the water-powered car. Stanley Meyer created an engine to split Hydrogen from H2O, just as thunderstorms have done naturally for eons, without chemical additives. Stanley Meyer's Water Fuel technique is made possible with a unique metal alloy that recreates hydrogen-splitting conditions of a thunderstorm.
+![StanleyMeyersDuneBuggy - Water Car.jpg](Stainless/StanleyMeyersDuneBuggy%20-%20Water%20Car.jpg)
+
+**Stanley Meyer** - Thermonuclear physicist & Inventor of the water-powered car. Stanley Meyer created an engine to split Hydrogen from H2O, just as thunderstorms have done naturally for eons, without electrolytes or chemical additives. Stanley Meyer's Water Fuel technique is made possible with a unique metal alloy that recreates hydrogen-splitting conditions of a thunderstorm.
 
 We actually found Stanley Meyer when a fact checker said:
 
@@ -403,6 +428,10 @@ In a **Voltrolysis Thunderstorm** world:
 
 https://stanslegacy.com
 
+---
+
+![Brandy Vaughan - Ex Pharma.png](Stainless/Brandy%20Vaughan%20-%20Ex%20Pharma.png)
+
 **Brandy Vaughan** - an Ex-pharmaceutical rep who used to work for Merck - One of the largest Pharmaceutical companies in  the world. Brandy sold Vioxx, a drug that killed people, and she saw how hard Pharmacy tried to cover up thousands and thousands of deaths associated with their product.
 
 [Ex-pharma rep Brandy Vaughan speaks vaccine reality in a 3-minute interview from Italy - YouTube](https://www.youtube.com/watch?v=mdJFSuGX-MU)
@@ -410,8 +439,6 @@ https://stanslegacy.com
 She left Pharmacy after she saw from the inside how corrupt **the system** was, and how Pharmacy profits off keeping you sick.
 
 After exposing the **harm** in P**harm**acy, Brandy Vaughan video documented how she was intimidated and physically threatened, by Big Pharma.
-
-![Brandy Vaughan - Ex Pharma.png](Stainless/Brandy%20Vaughan%20-%20Ex%20Pharma.png)
 
 [The Overt and Covert Intimidation of Brandy Vaughan - YouTube](https://www.youtube.com/watch?v=fuTXlCGjqMc) ([mirror](https://web.archive.org/web/20251121133925/https://www.youtube.com/watch?v=fuTXlCGjqMc) )
 
@@ -435,7 +462,9 @@ Big Tech profits off keeping you out-of-date.
 
 Stainless Steel is built to **fight Planned obsolescence**, and provide users with tools that give both experts and laymen <u>informed consent,</u> and the knowledge to repair hardware & software, and do scientific research.
 
-## A return to smarter science
+---
+
+## A return to Smarter Science
 
 ![Real Science vs Money Science.png](Stainless/Real%20Science%20vs%20Money%20Science.png)
 
@@ -447,11 +476,53 @@ In the 2020s, humans built a world that was financially rich, but spiritually ba
 
 Brandy Vaughn was influential in motivating the design of a systems language centered around primary-source **informed consent**, and seeing past the corporate narrative.
 
-**Edward Snowden** -  a former National Security Agency intelligence contractor and whistleblower who leaked classified documents revealing the existence of a US global surveillance program.
+---
 
-[NSA whistleblower Edward Snowden: I don't want to live in a society that does these sort of things - YouTube](https://www.youtube.com/watch?v=0hLjuVyIIrs)
+![Leo_Nikolaevich_Tolstoy_poses_for_a_portrait_at_the_age_of_20+The_Kingdom_of_God_Is_Within_You.jpg](Stainless/Leo_Nikolaevich_Tolstoy_poses_for_a_portrait_at_the_age_of_20+The_Kingdom_of_God_Is_Within_You.jpg)
 
-https://en.wikipedia.org/wiki/Edward_Snowden?useskin=vector
+## **Leo Tolstoy Anarchy** - Love Bros. End War.
+
+"Am I to submit my conscience to the acts taking place around me, am I to proclaim myself in agreement with the Government, which hangs erring men, sends soldiers to murder, demoralizes nations with opium[drugs] and spirits, and so on, or am I to submit my actions to conscience, i.e., not participate in Government, the actions of which are contrary to reason?"
+
+...
+
+Leo Tolstoy declared all war unethical and unchristian. Leo Tolstoy's writings inspired Gandhi and Martin Luther King to use non-violent ways to achieve better human rights.
+
+>  "The truth is that the State is a conspiracy designed not only to exploit, but above all to corrupt its citizens ... Henceforth, I shall never serve any government anywhere." - Leo Tolstoy
+
+In case you aren't sure what governments do to corrupt the citizens,
+consider the following:
+
+Governments, especially the American government:
+
+- Poisons your water supply https://en.wikipedia.org/wiki/Red_Hill_water_crisis?useskin=vector
+- Wanted to make it illegal for you to read and write: 
+
+US government today trying to make people illiterate? Yes. The US government wants people to be illiterate to the history of systems programming, that's why the government wants to get rid of C and C++ - They are the only systems languages that teach the entire history of modern computer science with code you can read and test for yourself. 
+
+Stainless is about encouraging tech literacy so man can stop being a slave to the machine.
+
+“Once men turned their thinking over to machines in the hope that this would set them free. But that only permitted other men with machines to enslave them.” - Dune
+
+Stainless supports **Leo Tolstoy Anarchy** - non-violent self-governance that promotes critical thinking and lets family and towns be entirely self-governed.
+
+Given that we have the internet, truly, we can do business with anyone in the world without needing a middle man. Nation-wide and state-wide government has been obsolete since the early 2000s.
+
+Imagine **a future where all the media is locally focused** so we can share wealth & knowledge with the people around us, instead of spreading ourselves thin with issues outside our control.
+
+Imagine a world where the entire town focused on local things we can actually control.
+
+...
+
+Leo Tolstoy Anarchy - Love bros, end war. Keep men free with education & self-governance.
+
+Christianity as revolutionary philosophy | The Christian Anarchism of Leo Tolstoy:
+
+https://www.youtube.com/watch?v=0jQGoL57PVM
+
+---
+
+![Alan Turing – English computer scientist (1912–1954).jpg](Stainless/Alan%20Turing%20–%20English%20computer%20scientist%20(1912–1954).jpg)
 
 **Alan Turing** - Alan Turing, the founder of computer science, was abused by government-endorsed medical treatment. Alan Turing was put on estrogen and sterilized by the government, because Turing's behavior did not conform to man's societal expectations. 
 
@@ -493,11 +564,27 @@ The most historically influential open-source game engines - DooM and Quake - we
 
 Frutiger Aero was popularized by Steve Job's Mac OS X Aqua and the iPhone in the early 2000s. 2000 to 2010 set the tone for good exciting things possible with technology.
 
+## Automated Idiots - Rejecting Arrogant Ignorance.
+
+"You could make a machine that eats food for you - you would starve, but at least you wouldn't have to go through the labor of eating food."
+
+This is the type of stupid that was fiction in the 1990s. But in the 2020s - It's hardly a joke - Companies are destroying resources meant for humans, stealing the water supply from humans, and selling us a lower quality artificial recording of things that used to be real and free.
+
+The most annoying trend is when you see entire forums of real human content intentionally deleted and replaced with a chatbot. Duolingo did this - They used to have real native speakers give insight and personal commentary on how to say things in a language with real world native speakers, but now the forum was completely deleted and replaced with a profitable chatbot that produced wrong answers.
+
+- Reject Automated Idiots.
+
+- Embrace **H**igher **I**nteligence.
+
+**Hi**.
+
+...
+
 # Is this Insane enough? No? Here's more insanity:
 
 ## Stainless is deterministic Logic-based language to refine Men in mind, body, and soul
 
-> The whole generation ... the masculine tone is passing out of the world; it’s ... a nervous, hysterical, chattering, canting [hypocritical] age, an age of hollow phrases and fake delicacy, exaggerated concerns, and coddled sensibilities, which, if we don’t look out, will usher in a reign of mediocrity, of the feeblest and flattest and the most pretentious that has ever been. - Henry James, 1886. 
+> The whole generation ... the masculine tone is passing out of the world; it’s ... a nervous, hysterical, chattering, canting [hypocritical] age, an age of hollow phrases and fake delicacy, exaggerated concerns, and coddled sensibilities, which, if we don’t look out, will usher in a reign of **mediocrity**, of the feeblest and flattest and <u>the most pretentious that has ever been. </u>- **Henry James, 1886.** 
 
 Stainless is a principled language meant for critical thinking - training **men** to have a strong mind-muscle connection. It's crazy but **we want future men to be swole computer scientists.**
 
@@ -555,6 +642,8 @@ Who knew how Jesus felt, but Jesus Christ probably got excited and perked up wit
 
 It's time to stop thinking man is some stoic idiot that does what he's told and feels nothing. That's the image that corporations want men to be. Corporations want robots, not men. It's time to stop being a robot.
 
+Be a man.
+
 ---
 
 ## How much do you dislike men loving men?
@@ -567,6 +656,8 @@ Do you hate men more than hangovers, or overdosing on drugs?
 These are all side effects of a world where men don't care about men.
 
 All the things we turn to because men refuse to love men.
+
+...
 
 Dear church and secular world,
 you are one in the same,

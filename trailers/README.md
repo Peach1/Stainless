@@ -2,8 +2,6 @@
 
 Trailers for The Stainless Steel Programming language
 
-Frutiger Aero Future - includes handmade 3D render from https://www.tiktok.com/@notthedarklord art where all the details are made by a real human artist.
-
 Spongebob Squarepants - from episodes 
 
 Season 2: "Artist Unknown"
